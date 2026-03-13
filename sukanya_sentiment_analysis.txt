@@ -1,0 +1,9 @@
+Mission Report
+
+Positive messages: 2
+Negative messages: 0
+Neutral messages: 0
+
+Conversation History:
+im happy -> Positive
+im very very happy -> Positive
